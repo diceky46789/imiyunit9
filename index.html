@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2563eb">
+<title>スロット英作文 v8 fixed</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<header class="top">
+  <div>
+    <h1>スロット英作文 v8</h1>
+    <p>日本語から英語の語順スロットを自力で作る練習</p>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="practice">練習</button>
+  <button class="tab" data-tab="explain">解説</button>
+  <button class="tab" data-tab="list">一覧</button>
+  <button class="tab" data-tab="settings">設定</button>
+</nav>
+
+<main>
+<section id="practice" class="tabPage activePage">
+  <section class="card">
+    <div class="metaRow">
+      <span id="counter">0 / 0</span>
+      <span id="tagBadge">category</span>
+    </div>
+    <div class="label">日本語</div>
+    <div id="jpText" class="jpText"></div>
+    <div id="slotInputs" class="slotInputs"></div>
+    <textarea id="answerInput" placeholder="全文入力もしたい場合はここに入力できます"></textarea>
+    <div class="mainButtons">
+      <button id="checkBtn" class="primary">答えを見る</button>
+      <button id="clearBtn">クリア</button>
+      <button id="speakJpBtn">日本語</button>
+      <button id="speakEnBtn">英語</button>
+    </div>
+    <div class="navPanel">
+      <button id="prevBtn">前へ</button>
+      <button id="nextBtn">次へ</button>
+      <button id="autoBtn">連続再生</button>
+    </div>
+    <div class="ratingRow">
+      <button data-rate="1">難しい</button>
+      <button data-rate="2">もう少し</button>
+      <button data-rate="3">できた</button>
+      <button data-rate="4">簡単</button>
+      <button id="excludeBtn">除外</button>
+    </div>
+  </section>
+</section>
+
+<section id="explain" class="tabPage">
+  <section class="card">
+    <div class="label">英語</div>
+    <div id="enText" class="enText"></div>
+    <div class="label">スロット分解</div>
+    <div id="structureText" class="structureText"></div>
+    <div class="label">解説</div>
+    <div id="exText" class="exText"></div>
+  </section>
+</section>
+
+<section id="list" class="tabPage">
+  <section class="panel">
+    <div class="listControls">
+      <label>一覧項目
+        <select id="listFieldSelect">
+          <option value="sentence_type">文タイプ</option>
+          <option value="question_unit">疑問ユニット</option>
+          <option value="connector">接続ユニット</option>
+          <option value="conditional_unit">仮定ユニット</option>
+          <option value="clause_unit">節ユニット</option>
+          <option value="verbal_unit">不定詞・動名詞</option>
+          <option value="comparison_unit">比較ユニット</option>
+          <option value="unit">意味ユニット</option>
+          <option value="pre_adverb">述語前副詞</option>
+          <option value="predicate_unit">述語ユニット</option>
+          <option value="object">目的語</option>
+          <option value="complement">補語</option>
+          <option value="post_adverb">述語後副詞</option>
+          <option value="place">場所</option>
+          <option value="time">時間</option>
+          <option value="reason">理由</option>
+          <option value="means">手段</option>
+          <option value="subject_desc">主語の説明</option>
+        </select>
+      </label>
+      <label>一覧内検索
+        <input id="listSearchInput" type="search" placeholder="not, been, if, because など">
+      </label>
+    </div>
+    <div id="listStats" class="listStats"></div>
+    <div id="unitList" class="unitList"></div>
+  </section>
+</section>
+
+<section id="settings" class="tabPage">
+  <section class="panel">
+    <div class="settingsGrid">
+      <label>カテゴリ<select id="categorySelect"></select></label>
+      <label>出題順
+        <select id="orderSelect">
+          <option value="sequential">CSV順</option>
+          <option value="random">ランダム</option>
+          <option value="weak">苦手優先</option>
+          <option value="excluded">除外のみ</option>
+        </select>
+      </label>
+      <label>問題検索<input id="searchInput" type="search" placeholder="退院、not、because など"></label>
+      <label>練習モード
+        <select id="modeSelect">
+          <option value="slot">スロット入力</option>
+          <option value="full">全文入力中心</option>
+          <option value="review">表示確認</option>
+        </select>
+      </label>
+      <label>ヒント段階
+        <select id="hintLevel">
+          <option value="0">ヒントなし</option>
+          <option value="1">文タイプまで表示</option>
+          <option value="2">主語まで表示</option>
+          <option value="3">意味ユニットまで表示</option>
+          <option value="4">述語ユニットまで表示</option>
+          <option value="all">すべて表示</option>
+        </select>
+      </label>
+      <label>日本語音声<select id="jaVoice"></select></label>
+      <label>英語音声<select id="enVoice"></select></label>
+      <label>読み上げ速度<input id="rateRange" type="range" min="0.5" max="1.2" step="0.05" value="0.85"></label>
+      <label>日本語と英語の間隔<input id="gapRange" type="range" min="300" max="3000" step="100" value="900"></label>
+      <label>文字サイズ<input id="fontRange" type="range" min="16" max="30" step="1" value="20"></label>
+      <label class="checkLabel"><input id="autoSpeakCheck" type="checkbox" checked>次の問題で日本語を自動再生</label>
+    </div>
+    <div class="mainButtons"><button id="resetBtn">履歴リセット</button></div>
+  </section>
+</section>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

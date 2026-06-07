@@ -1,0 +1,62 @@
+﻿id,category,jp,en,sentence_type,question_unit,connector,conditional_unit,clause_unit,verbal_unit,comparison_unit,subject,subject_desc,unit,pre_adverb,predicate_unit,object,complement,post_adverb,place,time,reason,means,explanation
+Q001,基本・受動,患者は明日退院できる。,The patient can be discharged tomorrow.,肯定文,,,,,,,The patient,,can,,be discharged,,,,,tomorrow,,,can が意味ユニット、be discharged が述語ユニットです。
+Q002,完了＋否定,患者はまだ退院していない。,The patient has not been discharged yet.,否定文,,,,,,,The patient,,has,not,been discharged,,,yet,,,,,not は述語前副詞、yet は述語後副詞です。
+Q003,頻度副詞,創部は通常数日以内に改善する。,The wound usually improves within a few days.,肯定文,,,,,,,The wound,,,usually,improves,,,,,within a few days,,,usually は述語前副詞です。
+Q004,診療,医師は患者に手術のリスクを丁寧に説明した。,The doctor carefully explained the risks of surgery to the patient.,肯定文,,,,,,,The doctor,,,carefully,explained,the risks of surgery,,,to the patient,,,,carefully は述語前副詞として置いています。
+Q005,診療,私は創部を慎重に診察した。,I examined the wound carefully.,肯定文,,,,,,,I,,,,examined,the wound,,carefully,,,,,carefully は述語後副詞です。
+Q006,比較,DCR-Aは従来法より有効かもしれない。,DCR-A may be more effective than the conventional procedure.,肯定文,,,,,,more effective than,DCR-A,,may,,be,,more effective than the conventional procedure,,,,,,比較表現は補語に入れます。
+Q007,主語説明,長期間流涙が続いている患者は手術を希望している。,The patient with long-standing epiphora wants to undergo surgery.,肯定文,,,,,to undergo,,The patient,with long-standing epiphora,wants to,,undergo,surgery,,,,,,,with long-standing epiphora は主語の説明です。
+Q008,否定文,患者は痛みを訴えていない。,The patient does not complain of pain.,否定文,,,,,,,The patient,,does,not,complain of,pain,,,,,,,does が意味ユニット、not が述語前副詞です。
+Q009,疑問文,患者は明日歩けますか。,Can the patient walk tomorrow?,疑問文,Can,,,,,,the patient,,can,,walk,,,,,tomorrow,,,疑問文では Can を文頭に出します。
+Q010,疑問文,患者はすでに退院していますか。,Has the patient already been discharged?,疑問文,Has,,,,,,the patient,,has,already,been discharged,,,,,,,,Has を文頭に出し、already は述語前副詞です。
+Q011,疑問文,なぜ患者はまだ退院していないのですか。,Why has the patient not been discharged yet?,疑問文,Why,,,,,,the patient,,has,not,been discharged,,,yet,,,,,Why + has + 主語 + not + 述語ユニットの順です。
+Q012,接続文,創部は改善したが、痛みは続いた。,"The wound improved, but the pain continued.",接続文,,but,,,,,The wound / the pain,,,,improved / continued,,,,,,,,but は対比を表す接続ユニットです。
+Q013,接続文,出血が続いたので、私たちは圧迫した。,"The bleeding continued, so we applied compression.",接続文,,so,,,,,The bleeding / we,,,,continued / applied,compression,,,,,,,so は結果を表します。
+Q014,理由,患者は発熱があったため、手術は延期された。,The operation was postponed because the patient had a fever.,接続文,,because,,,,,The operation / the patient,,,,was postponed / had,a fever,,,,,because the patient had a fever,,because 節は理由に入れることもできます。
+Q015,仮定法,感染があれば、手術を延期します。,"If there is infection, we will postpone the operation.",仮定法,,,If + will,,,,there / we,,will,,is / postpone,infection / the operation,,,,,,,"現実に起こり得る条件は If + 現在形, will を使います。"
+Q016,仮定法,私があなたなら、早めに受診します。,"If I were you, I would visit a doctor early.",仮定法,,,If + would,,,,I / I,,would,,were / visit,a doctor,you,early,,,,,仮定法では If I were you と would を組み合わせます。
+Q017,仮定法,もし患者がもっと早く来院していれば、感染は軽かったかもしれない。,"If the patient had visited earlier, the infection might have been milder.",仮定法,,,If + might have,,,,the patient / the infection,,might have,,had visited / been,,milder,,,earlier,,,過去の仮定は had + 過去分詞、結果側は might have been を使います。
+Q018,感嘆文,なんて創部がきれいなのでしょう。,How clean the wound is!,感嘆文,,,,,,How,the wound,,is,,be,,clean,,,,,,How + 形容詞 + 主語 + 動詞の形です。
+Q019,感嘆文,なんて難しい手術なのでしょう。,What a difficult operation it is!,感嘆文,,,,,,What a,it,,is,,be,,a difficult operation,,,,,,What a + 名詞句 + 主語 + 動詞の形です。
+Q020,節,私は患者が安定していると思います。,I think that the patient is stable.,肯定文,,,,that節,,,I / the patient,,,,think / is,that the patient is stable,stable,,,,,,that節を目的語として扱えます。
+Q021,節,医師はなぜ手術が必要かを説明した。,The doctor explained why the operation was necessary.,肯定文,,,,why節,,,The doctor / the operation,,,,explained / was,why the operation was necessary,necessary,,,,,,why節を目的語として扱えます。
+Q022,不定詞・動名詞,患者は手術を受けることを決めた。,The patient decided to undergo surgery.,肯定文,,,,,to undergo,,The patient,,,,decided,to undergo surgery,,,,,,,to undergo surgery が不定詞ユニットです。
+Q023,不定詞・動名詞,私は論文を読むことを楽しんでいる。,I enjoy reading papers.,肯定文,,,,,reading,,I,,,,enjoy,reading papers,,,,,,,reading papers が動名詞ユニットです。
+Q024,場所時間手段,患者は2024年に当院で抗菌薬により治療された。,The patient was treated at our hospital in 2024 with antibiotics.,肯定文,,,,,,,The patient,,,,was treated,,,,at our hospital,in 2024,,with antibiotics,場所→時間→手段の順で整理します。
+Q025,場所時間理由,患者は感染のため昨日当院を受診した。,The patient visited our hospital yesterday because of infection.,肯定文,,,,,,,The patient,,,,visited,our hospital,,,,yesterday,because of infection,,理由は because of infection と表せます。
+Q026,頻度・副詞,患者は数日以内に通常改善する。,The patient usually improves within a few days.,肯定文,,,,,,,The patient,,,usually,improves,,,,,within a few days,,,usually を述語前副詞として入力します。
+Q027,頻度・副詞,患者は術後にしばしば続く。,The patient often continues after surgery.,肯定文,,,,,,,The patient,,,often,continues,,,,,after surgery,,,often を述語前副詞として入力します。
+Q028,頻度・副詞,患者は経過観察中に徐々に減少する。,The patient gradually decreases during follow-up.,肯定文,,,,,,,The patient,,,gradually,decreases,,,,,during follow-up,,,gradually を述語前副詞として入力します。
+Q029,頻度・副詞,患者は6か月以内にまれに再発する。,The patient rarely recurs within six months.,肯定文,,,,,,,The patient,,,rarely,recurs,,,,,within six months,,,rarely を述語前副詞として入力します。
+Q030,頻度・副詞,創部は数日以内に通常改善する。,The wound usually improves within a few days.,肯定文,,,,,,,The wound,,,usually,improves,,,,,within a few days,,,usually を述語前副詞として入力します。
+Q031,頻度・副詞,創部は術後にしばしば続く。,The wound often continues after surgery.,肯定文,,,,,,,The wound,,,often,continues,,,,,after surgery,,,often を述語前副詞として入力します。
+Q032,頻度・副詞,創部は経過観察中に徐々に減少する。,The wound gradually decreases during follow-up.,肯定文,,,,,,,The wound,,,gradually,decreases,,,,,during follow-up,,,gradually を述語前副詞として入力します。
+Q033,頻度・副詞,創部は6か月以内にまれに再発する。,The wound rarely recurs within six months.,肯定文,,,,,,,The wound,,,rarely,recurs,,,,,within six months,,,rarely を述語前副詞として入力します。
+Q034,頻度・副詞,腫脹は数日以内に通常改善する。,The swelling usually improves within a few days.,肯定文,,,,,,,The swelling,,,usually,improves,,,,,within a few days,,,usually を述語前副詞として入力します。
+Q035,頻度・副詞,腫脹は術後にしばしば続く。,The swelling often continues after surgery.,肯定文,,,,,,,The swelling,,,often,continues,,,,,after surgery,,,often を述語前副詞として入力します。
+Q036,頻度・副詞,腫脹は経過観察中に徐々に減少する。,The swelling gradually decreases during follow-up.,肯定文,,,,,,,The swelling,,,gradually,decreases,,,,,during follow-up,,,gradually を述語前副詞として入力します。
+Q037,頻度・副詞,腫脹は6か月以内にまれに再発する。,The swelling rarely recurs within six months.,肯定文,,,,,,,The swelling,,,rarely,recurs,,,,,within six months,,,rarely を述語前副詞として入力します。
+Q038,頻度・副詞,痛みは数日以内に通常改善する。,The pain usually improves within a few days.,肯定文,,,,,,,The pain,,,usually,improves,,,,,within a few days,,,usually を述語前副詞として入力します。
+Q039,頻度・副詞,痛みは術後にしばしば続く。,The pain often continues after surgery.,肯定文,,,,,,,The pain,,,often,continues,,,,,after surgery,,,often を述語前副詞として入力します。
+Q040,頻度・副詞,痛みは経過観察中に徐々に減少する。,The pain gradually decreases during follow-up.,肯定文,,,,,,,The pain,,,gradually,decreases,,,,,during follow-up,,,gradually を述語前副詞として入力します。
+Q041,頻度・副詞,痛みは6か月以内にまれに再発する。,The pain rarely recurs within six months.,肯定文,,,,,,,The pain,,,rarely,recurs,,,,,within six months,,,rarely を述語前副詞として入力します。
+Q042,頻度・副詞,出血は数日以内に通常改善する。,The bleeding usually improves within a few days.,肯定文,,,,,,,The bleeding,,,usually,improves,,,,,within a few days,,,usually を述語前副詞として入力します。
+Q043,頻度・副詞,出血は術後にしばしば続く。,The bleeding often continues after surgery.,肯定文,,,,,,,The bleeding,,,often,continues,,,,,after surgery,,,often を述語前副詞として入力します。
+Q044,頻度・副詞,出血は経過観察中に徐々に減少する。,The bleeding gradually decreases during follow-up.,肯定文,,,,,,,The bleeding,,,gradually,decreases,,,,,during follow-up,,,gradually を述語前副詞として入力します。
+Q045,頻度・副詞,出血は6か月以内にまれに再発する。,The bleeding rarely recurs within six months.,肯定文,,,,,,,The bleeding,,,rarely,recurs,,,,,within six months,,,rarely を述語前副詞として入力します。
+Q046,否定文,患者は痛みを訴えない。,The patient does not complain of pain.,否定文,,,,,,,The patient,,does,not,complain of,pain,,,,,,,not を述語前副詞として入力します。
+Q047,否定文,創部は出血しない。,The wound does not bleed.,否定文,,,,,,,The wound,,does,not,bleed,,,,,,,,not を述語前副詞として入力します。
+Q048,否定文,症状は改善していない。,The symptoms have not improved yet.,否定文,,,,,,,The symptoms,,have,not,improved,,,yet,,,,,not を述語前副詞として入力します。
+Q049,否定文,患者は退院していない。,The patient has not been discharged yet.,否定文,,,,,,,The patient,,has,not,been discharged,,,yet,,,,,not を述語前副詞として入力します。
+Q050,否定文,欠損部は再建されなかった。,The defect was not reconstructed with a free flap.,否定文,,,,,,,The defect,,was,not,reconstructed,,,,,,,with a free flap,not を述語前副詞として入力します。
+Q051,否定文,私たちは感染を無視すべきではない。,We should not ignore the infection.,否定文,,,,,,,We,,should,not,ignore,the infection,,,,,,,not を述語前副詞として入力します。
+Q052,疑問文,患者は退院できますか。,Can the patient be discharged?,疑問文,Can,,,,,,the patient,,can,,be discharged,,,,,,,,Can を疑問ユニットとして文頭に置きます。
+Q053,疑問文,私たちは創部を確認すべきですか。,Should we check the wound?,疑問文,Should,,,,,,we,,should,,check,the wound,,,,,,,Should を疑問ユニットとして文頭に置きます。
+Q054,疑問文,症状は改善しましたか。,Have the symptoms improved?,疑問文,Have,,,,,,the symptoms,,have,,improved,,,,,,,,Have を疑問ユニットとして文頭に置きます。
+Q055,疑問文,患者は昨日来院しましたか。,Did the patient visit yesterday?,疑問文,Did,,,,,,the patient,,did,,visit,,,,,yesterday,,,Did を疑問ユニットとして文頭に置きます。
+Q056,疑問文,創部は通常出血しますか。,Does the wound usually bleed?,疑問文,Does,,,,,,the wound,,does,usually,bleed,,,,,,,,Does を疑問ユニットとして文頭に置きます。
+Q057,接続文,患者は来院し、医師は創部を確認した。,"The patient arrived, and the doctor checked the wound.",接続文,,and,,,,,The patient / the doctor,,,,arrived / checked,the wound,,,,,,,and を接続ユニットとして入力します。
+Q058,接続文,症状は改善したが、流涙は続いた。,"The symptoms improved, but epiphora continued.",接続文,,but,,,,,The symptoms / epiphora,,,,improved / continued,,,,,,,,but を接続ユニットとして入力します。
+Q059,接続文,痛みが強かったため、患者は再診した。,The patient returned because the pain was severe.,接続文,,because,,,,,The patient / the pain,,,,returned / was,,,,,,because the pain was severe,,because を接続ユニットとして入力します。
+Q060,接続文,創部が赤かったので、私たちは抗菌薬を開始した。,"The wound was red, so we started antibiotics.",接続文,,so,,,,,The wound / we,,,,was / started,antibiotics,,,,,,,so を接続ユニットとして入力します。
+Q061,接続文,創部は小さかったが、痛みは強かった。,"Although the wound was small, the pain was severe.",接続文,,although,,,,,the wound / the pain,,,,was / was,,,,,,,,although を接続ユニットとして入力します。
